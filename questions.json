@@ -1,0 +1,1682 @@
+[
+  {
+    "id": 1,
+    "cat": "ml",
+    "q": "Le Machine Learning est :",
+    "opts": [
+      "Une sous-branche de l'IA qui permet aux machines d'apprendre à partir de données sans être explicitement programmées",
+      "Un langage de programmation spécialisé pour l'IA",
+      "Un type de base de données pour les grands volumes",
+      "Un système expert basé sur des règles codées manuellement"
+    ],
+    "exp": "Le ML est une sous-branche de l'IA. Contrairement aux systèmes experts (règles manuelles), il découvre des patterns automatiquement à partir des données."
+  },
+  {
+    "id": 2,
+    "cat": "ml",
+    "q": "Un 'feature' (caractéristique) en Machine Learning correspond à :",
+    "opts": [
+      "Une colonne du jeu de données représentant une variable d'entrée",
+      "La variable cible que le modèle cherche à prédire",
+      "Un hyperparamètre du modèle",
+      "Une erreur de prédiction du modèle"
+    ],
+    "exp": "Un feature (caractéristique ou attribut) est une variable d'entrée — une colonne dans le dataset. Le label (étiquette) est la variable de sortie à prédire."
+  },
+  {
+    "id": 3,
+    "cat": "ml",
+    "q": "L'overfitting (sur-apprentissage) correspond à :",
+    "opts": [
+      "Un modèle qui mémorise les données d'entraînement mais généralise mal sur de nouvelles données",
+      "Un modèle trop simple qui ne capture pas la structure des données",
+      "Un modèle avec trop peu de données d'entraînement",
+      "Une technique de régularisation pour améliorer le modèle"
+    ],
+    "exp": "L'overfitting se produit quand le modèle apprend le 'bruit' des données d'entraînement. Il a un faible training error mais un test error élevé. Solutions : régularisation, dropout, plus de données, cross-validation."
+  },
+  {
+    "id": 4,
+    "cat": "ml",
+    "q": "L'apprentissage supervisé se caractérise par :",
+    "opts": [
+      "L'utilisation de données étiquetées (avec labels) pour entraîner le modèle",
+      "L'absence de labels dans les données d'entraînement",
+      "L'apprentissage par essai-erreur avec des récompenses",
+      "L'utilisation d'un mélange de données étiquetées et non étiquetées"
+    ],
+    "exp": "Supervisé = données avec labels (ex: prix de maisons avec leurs caractéristiques). Non-supervisé = données sans labels (ex: K-means). Par renforcement = agent apprend par récompenses/punitions."
+  },
+  {
+    "id": 5,
+    "cat": "ml",
+    "q": "L'algorithme K-means est un algorithme d'apprentissage :",
+    "opts": [
+      "Non supervisé — regroupe des données en k clusters sans étiquettes",
+      "Supervisé — utilise des labels pour classer les données",
+      "Par renforcement — apprend par récompenses",
+      "Semi-supervisé — mélange labels et non-labels"
+    ],
+    "exp": "K-means est non supervisé : il regroupe les données en k clusters basés sur la distance (centroïdes). Aucune étiquette n'est nécessaire. Le nombre k doit être spécifié à l'avance."
+  },
+  {
+    "id": 6,
+    "cat": "ml",
+    "q": "La normalisation (MinMaxScaler) consiste à :",
+    "opts": [
+      "Mettre toutes les variables sur la même échelle entre 0 et 1",
+      "Centrer les données autour de 0 avec un écart-type de 1",
+      "Supprimer les valeurs aberrantes du dataset",
+      "Réduire la dimension des données"
+    ],
+    "exp": "Normalisation → [0,1] via (x-min)/(max-min). Standardisation (StandardScaler) → moyenne=0, std=1 via (x-μ)/σ. Les deux évitent que les features à grande échelle dominent."
+  },
+  {
+    "id": 7,
+    "cat": "ml",
+    "q": "La PCA (Analyse en Composantes Principales) sert à :",
+    "opts": [
+      "Réduire la dimension des données en conservant le maximum de variance",
+      "Augmenter la taille du dataset par duplication",
+      "Encoder les variables catégorielles en numériques",
+      "Détecter les valeurs manquantes dans le dataset"
+    ],
+    "exp": "PCA = réduction de dimension non supervisée. Elle projette les données dans un espace de dimension inférieure en conservant les directions de plus grande variance (composantes principales)."
+  },
+  {
+    "id": 8,
+    "cat": "ml",
+    "q": "Le one-hot encoding est utilisé pour :",
+    "opts": [
+      "Encoder les variables catégorielles en vecteurs binaires numériques",
+      "Normaliser les variables numériques entre 0 et 1",
+      "Gérer les valeurs manquantes dans un dataset",
+      "Réduire la dimension des données"
+    ],
+    "exp": "One-hot encoding crée une colonne binaire (0/1) par catégorie. Ex: couleur=[rouge,bleu,vert] → 3 colonnes. Évite d'introduire un ordre artificiel (problème du label encoding pour les catégories nominales)."
+  },
+  {
+    "id": 9,
+    "cat": "ml",
+    "q": "SMOTE est une technique pour :",
+    "opts": [
+      "Augmenter artificiellement la classe minoritaire dans un dataset déséquilibré",
+      "Réduire la dimension des données à 2 composantes",
+      "Normaliser les features entre -1 et 1",
+      "Supprimer les doublons dans le dataset"
+    ],
+    "exp": "SMOTE (Synthetic Minority Over-sampling Technique) génère de nouveaux exemples synthétiques interpolés entre les exemples minoritaires existants — utile pour les datasets déséquilibrés (ex: détection de fraude)."
+  },
+  {
+    "id": 10,
+    "cat": "ml",
+    "q": "La régression logistique est utilisée pour :",
+    "opts": [
+      "La classification binaire — prédit une probabilité entre 0 et 1 via la fonction sigmoïde",
+      "Prédire une valeur continue comme le prix d'une maison",
+      "Regrouper des données sans étiquettes",
+      "Réduire la dimension d'un dataset"
+    ],
+    "exp": "Malgré son nom, la régression logistique est un classificateur. Elle modélise P(y=1|x) = σ(wᵀx) où σ est la sigmoïde. Sortie entre 0 et 1, seuil à 0.5 pour la décision."
+  },
+  {
+    "id": 11,
+    "cat": "ml",
+    "q": "Le F1-score est préféré à l'accuracy (précision globale) quand :",
+    "opts": [
+      "Les classes sont déséquilibrées (une classe très majoritaire)",
+      "Le dataset est grand et bien équilibré",
+      "On veut uniquement minimiser les faux positifs",
+      "Le modèle est un réseau de neurones profond"
+    ],
+    "exp": "F1 = 2×(Précision×Rappel)/(Précision+Rappel). Quand les classes sont déséquilibrées (ex: 99% négatif), accuracy=99% même en prédisant toujours négatif ! F1 pénalise ce comportement."
+  },
+  {
+    "id": 12,
+    "cat": "ml",
+    "q": "DBSCAN est un algorithme de clustering qui :",
+    "opts": [
+      "Trouve des clusters de forme arbitraire et identifie les outliers automatiquement",
+      "Nécessite de spécifier le nombre de clusters à l'avance",
+      "Fonctionne uniquement avec des données linéairement séparables",
+      "Utilise des centroïdes pour définir les clusters"
+    ],
+    "exp": "DBSCAN (Density-Based Spatial Clustering) forme des clusters basés sur la densité. Avantages : détecte les formes arbitraires, identifie les outliers (bruit). Ne nécessite pas k. Paramètres : ε (rayon) et MinPts."
+  },
+  {
+    "id": 13,
+    "cat": "ml",
+    "q": "La cross-validation k-fold sert à :",
+    "opts": [
+      "Évaluer la robustesse d'un modèle en testant sur k sous-ensembles différents",
+      "Augmenter artificiellement la taille du dataset",
+      "Sélectionner automatiquement les meilleurs hyperparamètres",
+      "Réduire le temps d'entraînement du modèle"
+    ],
+    "exp": "Cross-validation k-fold : divise les données en k parties, entraîne sur k-1 et teste sur 1, répète k fois. Donne une estimation plus fiable des performances que un seul train/test split."
+  },
+  {
+    "id": 14,
+    "cat": "ml",
+    "q": "La précision (Precision) est définie comme :",
+    "opts": [
+      "VP / (VP + FP) — parmi les prédictions positives, combien sont correctes",
+      "VP / (VP + FN) — parmi les vrais positifs, combien ont été détectés",
+      "(VP + VN) / Total — proportion totale de prédictions correctes",
+      "FP / (FP + VP) — taux de faux positifs"
+    ],
+    "exp": "Précision = VP/(VP+FP). Répond à : 'Quand le modèle dit positif, a-t-il raison ?'. Rappel = VP/(VP+FN) : 'Parmi tous les positifs réels, combien a-t-il trouvés ?'. F1 équilibre les deux."
+  },
+  {
+    "id": 15,
+    "cat": "ml",
+    "q": "Le dropout en Deep Learning est une technique de :",
+    "opts": [
+      "Régularisation qui désactive aléatoirement des neurones pendant l'entraînement",
+      "Initialisation des poids du réseau",
+      "Optimisation du gradient",
+      "Réduction de la taille du réseau"
+    ],
+    "exp": "Dropout (Hinton, 2012) : à chaque forward pass, chaque neurone est désactivé avec probabilité p (ex: 0.5). Force le réseau à apprendre des représentations redondantes et robustes. Réduit l'overfitting."
+  },
+  {
+    "id": 16,
+    "cat": "ml",
+    "q": "La backpropagation sert à :",
+    "opts": [
+      "Calculer les gradients via la règle de la chaîne et ajuster les poids par descente de gradient",
+      "Propager les données en avant à travers le réseau",
+      "Initialiser les poids du réseau aléatoirement",
+      "Réduire la taille des couches cachées"
+    ],
+    "exp": "Backpropagation : 1) Forward pass (calcule prédiction + erreur), 2) Backward pass (propage l'erreur en arrière via la règle de la chaîne), 3) Mise à jour des poids w = w - α∇L."
+  },
+  {
+    "id": 17,
+    "cat": "ml",
+    "q": "LSTM (Long Short-Term Memory) résout le problème :",
+    "opts": [
+      "Du gradient qui disparaît (vanishing gradient) dans les RNN profonds",
+      "De l'overfitting dans les réseaux denses",
+      "De la lenteur de convergence dans le CNN",
+      "Du déséquilibre des classes dans les données"
+    ],
+    "exp": "Les RNN standards souffrent du vanishing gradient (gradients → 0 pour séquences longues). LSTM introduit une cellule mémoire et 3 portes (entrée, oubli, sortie) qui contrôlent le flux d'information."
+  },
+  {
+    "id": 18,
+    "cat": "ml",
+    "q": "GAN (Generative Adversarial Network) est composé de :",
+    "opts": [
+      "Un générateur (crée de faux exemples) et un discriminateur (distingue vrai/faux) en compétition",
+      "Un encodeur et un décodeur pour compresser les données",
+      "Plusieurs arbres de décision en ensemble",
+      "Un réseau convolutif et un réseau récurrent"
+    ],
+    "exp": "GAN (Goodfellow, 2014) : le Générateur crée de faux exemples pour tromper le Discriminateur. Le Discriminateur essaie de distinguer vrai/faux. Ils s'améliorent mutuellement. Utilisé pour la génération d'images."
+  },
+  {
+    "id": 19,
+    "cat": "ml",
+    "q": "Random Forest est :",
+    "opts": [
+      "Un ensemble (bagging) d'arbres de décision entraînés sur des sous-ensembles aléatoires des données",
+      "Un seul arbre de décision très profond",
+      "Un algorithme de clustering non supervisé",
+      "Un type de réseau de neurones récurrent"
+    ],
+    "exp": "Random Forest : entraîne N arbres de décision chacun sur un bootstrap sample + sous-ensemble aléatoire de features. Prédiction = vote majoritaire (classification) ou moyenne (régression). Réduit l'overfitting."
+  },
+  {
+    "id": 20,
+    "cat": "ml",
+    "q": "SVM (Support Vector Machine) trouve :",
+    "opts": [
+      "L'hyperplan à marge maximale séparant les classes — les vecteurs support sont les points les plus proches",
+      "La courbe qui minimise l'erreur quadratique entre les points",
+      "Le centroïde optimal pour chaque classe",
+      "L'arbre de décision avec le moins de nœuds"
+    ],
+    "exp": "SVM maximise la marge entre l'hyperplan séparateur et les vecteurs support (points les plus proches du plan). Très efficace en haute dimension. Le kernel trick permet les frontières non linéaires."
+  },
+  {
+    "id": 21,
+    "cat": "ia",
+    "q": "L'IA symbolique se base sur :",
+    "opts": [
+      "Des règles logiques et la manipulation de symboles (représentation des connaissances)",
+      "Des réseaux de neurones artificiels inspirés du cerveau",
+      "L'apprentissage à partir de données massives",
+      "Des algorithmes génétiques imitant l'évolution"
+    ],
+    "exp": "IA symbolique (GOFAI - Good Old-Fashioned AI) : utilise des règles IF-THEN, la logique formelle, les ontologies. Ex: systèmes experts. Avantage: explicable. Limite: difficile à maintenir pour des domaines complexes."
+  },
+  {
+    "id": 22,
+    "cat": "ia",
+    "q": "La 'Narrow AI' (IA étroite) désigne :",
+    "opts": [
+      "Une IA spécialisée dans une seule tâche spécifique (ex: reconnaissance faciale, AlphaGo)",
+      "Une IA capable de généraliser à tous types de tâches comme un humain",
+      "Une IA consciente d'elle-même",
+      "Une IA qui apprend sans supervision"
+    ],
+    "exp": "Narrow AI (ANI) = IA actuelle : excellente dans une tâche précise. Ex: GPT (texte), DALL-E (images). L'AGI (General AI) = hypothétique IA à capacités humaines générales. L'ASI (Super AI) = IA dépassant l'humain."
+  },
+  {
+    "id": 23,
+    "cat": "ia",
+    "q": "Le test de Turing évalue :",
+    "opts": [
+      "Si une machine peut simuler une conversation humaine au point qu'un juge ne puisse pas la distinguer",
+      "La vitesse de traitement d'un ordinateur",
+      "La capacité d'une IA à jouer aux échecs",
+      "La précision d'un système de vision artificielle"
+    ],
+    "exp": "Test de Turing (1950) : un humain conversation avec une machine et un humain via texte. Si le juge ne peut distinguer la machine de l'humain, la machine 'pense'. Critiqué mais influent — reste une référence culturelle."
+  },
+  {
+    "id": 24,
+    "cat": "ia",
+    "q": "John McCarthy est connu pour :",
+    "opts": [
+      "Avoir inventé le terme 'Intelligence Artificielle' lors de la conférence de Dartmouth en 1956",
+      "Avoir créé le premier réseau de neurones artificiel",
+      "Avoir développé l'algorithme de backpropagation",
+      "Avoir fondé DeepMind et créé AlphaGo"
+    ],
+    "exp": "John McCarthy = père de l'IA. Conférence de Dartmouth (1956) : premier usage officiel du terme 'AI'. Il a aussi créé le langage LISP. Le paradoxe de Moravec (Rodney Brooks) : tâches 'faciles' humain = difficiles pour IA."
+  },
+  {
+    "id": 25,
+    "cat": "ia",
+    "q": "BERT est un modèle de NLP :",
+    "opts": [
+      "Pré-entraîné bidirectionnel (lit le contexte gauche ET droite) de Google (2018)",
+      "Autorégressif qui génère du texte mot par mot de gauche à droite",
+      "Uniquement entraîné sur des données médicales",
+      "Un réseau convolutif pour l'analyse de sentiment"
+    ],
+    "exp": "BERT (Bidirectional Encoder Representations from Transformers) : pré-entraîné sur Wikipedia + BooksCorpus. Bidirectionnel (vs GPT unidirectionnel). Fine-tuning pour classification, NER, QA. Révolution NLP en 2018."
+  },
+  {
+    "id": 26,
+    "cat": "ia",
+    "q": "Le mécanisme d'attention dans les Transformers permet :",
+    "opts": [
+      "De pondérer l'importance de chaque mot par rapport aux autres dans une séquence",
+      "De réduire la dimension des embeddings de mots",
+      "De diviser le dataset en mini-batches",
+      "D'initialiser les poids du réseau"
+    ],
+    "exp": "Attention = 'Que doit regarder chaque mot pour comprendre les autres ?'. Self-attention calcule Q, K, V matrices. score = softmax(QKᵀ/√d)×V. Multi-head attention = plusieurs têtes en parallèle. Fondement des Transformers."
+  },
+  {
+    "id": 27,
+    "cat": "ia",
+    "q": "Le stemming et la lemmatisation diffèrent par :",
+    "opts": [
+      "Stemming coupe brutalement les suffixes (racine approchée), lemmatisation retourne la forme canonique correcte",
+      "Stemming utilise un dictionnaire, lemmatisation est basé sur des règles",
+      "Stemming est plus lent mais plus précis",
+      "Les deux sont identiques"
+    ],
+    "exp": "Stemming : 'running' → 'run', 'studies' → 'studi' (approximatif, rapide). Lemmatisation : 'better' → 'good', 'running' → 'run' (correct, utilise un dictionnaire morphologique). Lemmatisation = plus précis mais plus lent."
+  },
+  {
+    "id": 28,
+    "cat": "ia",
+    "q": "L'algorithme A* est utilisé pour :",
+    "opts": [
+      "Trouver le chemin optimal dans un graphe avec une heuristique admissible",
+      "Regrouper des données en clusters de façon hiérarchique",
+      "Générer des images synthétiques réalistes",
+      "Entraîner un réseau de neurones"
+    ],
+    "exp": "A* combine Dijkstra (coût réel g(n)) + heuristique h(n) estimant le coût restant. f(n) = g(n) + h(n). Si h est admissible (ne surestime jamais), A* garantit le chemin optimal. Utilisé en GPS, jeux vidéo, robotique."
+  },
+  {
+    "id": 29,
+    "cat": "ia",
+    "q": "La logique floue (fuzzy logic) permet de :",
+    "opts": [
+      "Raisonner avec des degrés de vérité entre 0 et 1 pour gérer l'incertitude et l'imprécision",
+      "Traiter uniquement des valeurs binaires (vrai/faux)",
+      "Entraîner des réseaux de neurones plus rapidement",
+      "Détecter les anomalies dans les séries temporelles"
+    ],
+    "exp": "Logique floue (Zadeh, 1965) : contrairement à la logique classique (0 ou 1), les propositions ont un degré de vérité entre 0 et 1. Ex: 'Il fait chaud' = 0.8. Utilisé dans les systèmes de contrôle, électroménager."
+  },
+  {
+    "id": 30,
+    "cat": "ia",
+    "q": "Les algorithmes génétiques s'inspirent de :",
+    "opts": [
+      "L'évolution biologique — sélection naturelle, croisement, mutation",
+      "Le comportement des fourmis cherchant le chemin le plus court",
+      "Le refroidissement des métaux",
+      "Le comportement de bancs de poissons"
+    ],
+    "exp": "Algorithmes génétiques (Holland, 1975) : population → sélection (fitness) → croisement → mutation → nouvelle génération. PSO (Particle Swarm) = oiseaux/poissons. Simulated Annealing = refroidissement métaux."
+  },
+  {
+    "id": 31,
+    "cat": "ia",
+    "q": "L'optimiseur Adam combine :",
+    "opts": [
+      "Momentum (direction) + RMSprop (adaptation du taux d'apprentissage par paramètre)",
+      "Gradient descent + régularisation L2",
+      "Dropout + batch normalization",
+      "SGD + cross-validation"
+    ],
+    "exp": "Adam (Kingma & Ba, 2014) : combine momentum (moyenne des gradients passés) et RMSprop (adaptation par paramètre). Très efficace en pratique. Taux d'apprentissage adaptatif par paramètre. Standard en deep learning."
+  },
+  {
+    "id": 32,
+    "cat": "ia",
+    "q": "Le biais algorithmique résulte principalement de :",
+    "opts": [
+      "Données d'entraînement reflétant des inégalités ou discriminations existantes dans la société",
+      "Une erreur dans le code de l'algorithme",
+      "Un manque de puissance de calcul",
+      "L'utilisation d'un langage de programmation inadapté"
+    ],
+    "exp": "Biais algorithmique : si les données historiques reflètent des discriminations (ex: recrutement), le modèle les reproduira. COMPAS (récidivisme), Amazon recrutement (2018). Solutions : données représentatives, audits, fairness metrics."
+  },
+  {
+    "id": 33,
+    "cat": "ia",
+    "q": "CNN (Convolutional Neural Network) est principalement utilisé pour :",
+    "opts": [
+      "Le traitement d'images — détection de features locales via des filtres convolutifs",
+      "Le traitement de texte et la traduction automatique",
+      "La prédiction de séries temporelles",
+      "Le clustering non supervisé"
+    ],
+    "exp": "CNN : couches convolutives appliquent des filtres glissants pour détecter edges, textures, formes. Pooling réduit la dimension spatiale. Très efficace en vision : classification, détection d'objets (YOLO), segmentation."
+  },
+  {
+    "id": 34,
+    "cat": "ia",
+    "q": "Un autoencodeur est utilisé pour :",
+    "opts": [
+      "La réduction de dimension non supervisée — encode en représentation compacte puis décode",
+      "La génération d'images ultra-réalistes via deux réseaux adversaires",
+      "La classification supervisée d'images",
+      "La traduction automatique de texte"
+    ],
+    "exp": "Autoencodeur : encodeur compresse l'entrée x → vecteur latent z (bottleneck), décodeur reconstruit x̂ depuis z. Apprentissage non supervisé. Variational Autoencoder (VAE) permet la génération. Utilisé pour débruitage, anomalie."
+  },
+  {
+    "id": 35,
+    "cat": "ia",
+    "q": "YOLO (You Only Look Once) est :",
+    "opts": [
+      "Un modèle de détection d'objets en temps réel qui traite l'image en une seule passe",
+      "Un modèle de génération de texte",
+      "Un algorithme de clustering pour images",
+      "Un type de RNN pour la vision"
+    ],
+    "exp": "YOLO : divise l'image en grille, prédit bounding boxes + classes en une seule forward pass. Très rapide (temps réel). Comparé à R-CNN (plus précis mais plus lent). YOLOv8 = version actuelle. Utilisé en surveillance, conduite autonome."
+  },
+  {
+    "id": 36,
+    "cat": "bigdata",
+    "q": "Les 3V fondamentaux du Big Data désignent :",
+    "opts": [
+      "Volume (quantité massive), Vitesse (rapidité de génération), Variété (diversité des formats)",
+      "Valeur, Vérité, Virtualisation",
+      "Validité, Vision, Volumétrie",
+      "Vitesse, Visibilité, Virtualisation"
+    ],
+    "exp": "3V de Doug Laney (2001) : Volume (petabytes, exabytes), Vitesse (temps réel, streaming), Variété (structuré, semi-structuré, non-structuré). Souvent étendus à 5V avec Véracité (qualité) et Valeur (utilité métier)."
+  },
+  {
+    "id": 37,
+    "cat": "bigdata",
+    "q": "HDFS (Hadoop Distributed File System) stocke les données en :",
+    "opts": [
+      "Blocs distribués sur plusieurs nœuds DataNode avec réplication (défaut: 3 copies)",
+      "Une base de données relationnelle distribuée",
+      "Des fichiers JSON sur un seul serveur maître",
+      "Des tables columnar compressées"
+    ],
+    "exp": "HDFS : fichiers découpés en blocs (défaut 128 MB). Chaque bloc répliqué sur 3 DataNodes (tolérance pannes). NameNode gère les métadonnées. Secondary NameNode = sauvegarde des métadonnées (pas une vraie copie HA)."
+  },
+  {
+    "id": 38,
+    "cat": "bigdata",
+    "q": "MapReduce fonctionne en :",
+    "opts": [
+      "Phase Map (distribue et transforme les données) puis Reduce (agrège les résultats)",
+      "Phase Query (interroge) puis Index (indexe) les données",
+      "Phase Read (lit) puis Write (écrit) en parallèle",
+      "Phase Split (divise) puis Merge (fusionne) les fichiers"
+    ],
+    "exp": "MapReduce (Google, 2004) : Map émet des paires (clé, valeur) → Shuffle & Sort (regroupe par clé) → Reduce agrège. Ex: comptage de mots. Avantage: parallélisme massif. Limite: lent (écrit sur disque entre les phases)."
+  },
+  {
+    "id": 39,
+    "cat": "bigdata",
+    "q": "Apache Spark se distingue de MapReduce par :",
+    "opts": [
+      "Son traitement en mémoire RAM (jusqu'à 100x plus rapide) grâce aux RDD",
+      "Son utilisation exclusive du stockage SSD",
+      "Sa capacité à traiter uniquement les données structurées",
+      "Son intégration avec les bases de données SQL uniquement"
+    ],
+    "exp": "Spark (2009, Berkeley) : garde les données intermédiaires en mémoire → évite les I/O disque répétitifs de MapReduce. RDD = Resilient Distributed Dataset (immuable, distribué, tolérant pannes). APIs: Scala, Python, Java, R."
+  },
+  {
+    "id": 40,
+    "cat": "bigdata",
+    "q": "Un RDD (Resilient Distributed Dataset) Spark est :",
+    "opts": [
+      "Une collection immuable de données distribuées sur le cluster, recalculable en cas de panne",
+      "Un fichier CSV stocké dans HDFS",
+      "Une table SQL distribuée sur plusieurs nœuds",
+      "Un conteneur Docker pour les jobs Spark"
+    ],
+    "exp": "RDD : immuable (transformations créent nouveaux RDD), distribué (partitions sur plusieurs nœuds), résilient (lignage permet recalcul). Transformations = lazy (map, filter, flatMap). Actions = déclenchent l'exécution (collect, count)."
+  },
+  {
+    "id": 41,
+    "cat": "bigdata",
+    "q": "Apache Kafka est utilisé pour :",
+    "opts": [
+      "Le streaming de messages distribué — publish/subscribe à très haut débit et faible latence",
+      "Le stockage de données historiques en colonnes",
+      "L'orchestration de workflows Hadoop",
+      "La gestion des ressources dans un cluster YARN"
+    ],
+    "exp": "Kafka (LinkedIn, 2011) : broker de messages distribué. Producteurs publient dans des Topics (partitionnés). Consommateurs s'abonnent. Rétention configurable. Clé de l'architecture Lambda/Kappa pour le temps réel."
+  },
+  {
+    "id": 42,
+    "cat": "bigdata",
+    "q": "L'architecture Lambda combine :",
+    "opts": [
+      "Une couche Batch (historique exact) + une couche Speed (temps réel approché) + Serving layer",
+      "Deux bases NoSQL en parallèle (MongoDB + Cassandra)",
+      "Hadoop et Spark sur le même cluster",
+      "ETL + ELT dans un même pipeline"
+    ],
+    "exp": "Architecture Lambda (N. Marz) : Batch layer (recompute tout periodiquement, exact), Speed layer (streaming temps réel, données récentes), Serving layer (fusionne les deux). Complexe à maintenir → Architecture Kappa simplifie avec streaming seul."
+  },
+  {
+    "id": 43,
+    "cat": "bigdata",
+    "q": "La lazy evaluation dans Spark signifie que :",
+    "opts": [
+      "Les transformations (map, filter) ne s'exécutent qu'au moment où une action (collect, count) est déclenchée",
+      "Les données sont chargées progressivement depuis le disque",
+      "Le cluster attend que tous les nœuds soient disponibles",
+      "Les résultats sont mis en cache automatiquement"
+    ],
+    "exp": "Lazy evaluation : Spark construit un plan d'exécution (DAG) mais ne l'exécute pas immédiatement. Transformations = lazy (construisent le plan). Actions = eager (déclenchent l'exécution). Avantage : optimisation globale du plan."
+  },
+  {
+    "id": 44,
+    "cat": "bigdata",
+    "q": "Le shuffling dans Spark est :",
+    "opts": [
+      "Le transfert de données entre nœuds lors d'opérations (groupBy, join) — très coûteux en réseau",
+      "La compression automatique des données avant stockage",
+      "La redistribution des partitions pour équilibrer la charge",
+      "L'initialisation aléatoire des paramètres du modèle ML"
+    ],
+    "exp": "Shuffle = mouvement de données entre les exécuteurs (nœuds). Déclenché par groupByKey, reduceByKey, join. Très coûteux car nécessite sérialisation + transfert réseau + désérialisation. Éviter avec broadcast join ou partitionBy."
+  },
+  {
+    "id": 45,
+    "cat": "bigdata",
+    "q": "Le NameNode dans Hadoop est responsable de :",
+    "opts": [
+      "Les métadonnées du système de fichiers (noms, emplacements des blocs, réplication)",
+      "Le stockage physique des blocs de données",
+      "L'exécution des tâches Map et Reduce",
+      "La gestion des ressources CPU et RAM"
+    ],
+    "exp": "NameNode = maître HDFS : gère le namespace (arborescence) et les métadonnées (fichier→blocs→DataNodes). Point de défaillance unique (SPOF) → HDFS HA avec NameNode actif/standby. DataNodes = esclave, stockent les blocs physiques."
+  },
+  {
+    "id": 46,
+    "cat": "bigdata",
+    "q": "Apache Hive permet de :",
+    "opts": [
+      "Exécuter des requêtes de type SQL (HiveQL) sur des données stockées dans HDFS",
+      "Stocker des données en temps réel dans des tables relationnelles",
+      "Orchestrer des workflows de traitement de données",
+      "Importer des données depuis des bases relationnelles vers Hadoop"
+    ],
+    "exp": "Hive (Facebook) : traduit HiveQL en jobs MapReduce/Spark. Convient à l'analyse de gros volumes (data warehousing sur Hadoop). Pas adapté aux requêtes interactives rapides → utiliser Presto/Impala. Métastore Hive = catalogue de tables."
+  },
+  {
+    "id": 47,
+    "cat": "bigdata",
+    "q": "Un Data Lakehouse combine :",
+    "opts": [
+      "Les avantages du Data Lake (stockage brut) et du Data Warehouse (ACID, schéma, requêtes rapides)",
+      "Deux bases de données relationnelles en haute disponibilité",
+      "Un data lake et un système de streaming en temps réel",
+      "HDFS et une base de données SQL uniquement"
+    ],
+    "exp": "Lakehouse (Databricks/Delta Lake) = nouvelle architecture. Data Lake : stockage brut bas coût (S3, ADLS) mais sans ACID ni performances. Data Warehouse : structuré, rapide mais cher. Lakehouse : les deux via Delta/Iceberg/Hudi."
+  },
+  {
+    "id": 48,
+    "cat": "bigdata",
+    "q": "ETL signifie :",
+    "opts": [
+      "Extract (extraire des sources), Transform (transformer/nettoyer), Load (charger en destination)",
+      "Execute, Test, Launch",
+      "Encode, Transfer, Log",
+      "Evaluate, Train, Learn"
+    ],
+    "exp": "ETL = processus fondamental d'intégration de données. Extract : lire depuis sources hétérogènes. Transform : nettoyer, convertir, enrichir. Load : écrire en destination (DW, DataLake). ELT (moderne) : Load d'abord, Transform après dans la destination."
+  },
+  {
+    "id": 49,
+    "cat": "cloud",
+    "q": "IaaS, PaaS et SaaS diffèrent par :",
+    "opts": [
+      "Le niveau d'abstraction — IaaS=infrastructure virtualisée, PaaS=plateforme dev, SaaS=application prête à l'emploi",
+      "Leur zone géographique de déploiement",
+      "Leur prix — IaaS moins cher, SaaS plus cher",
+      "Le fournisseur cloud qui les propose"
+    ],
+    "exp": "Pizza analogy: IaaS (VM, réseau) = pizza surgelée (vous cuisinez), PaaS (Heroku, App Engine) = livraison pizza (vous mangez), SaaS (Gmail, Salesforce) = restaurant (tout fourni). Plus on monte, moins on gère d'infrastructure."
+  },
+  {
+    "id": 50,
+    "cat": "cloud",
+    "q": "L'élasticité du cloud computing signifie :",
+    "opts": [
+      "Ajuster automatiquement les ressources (scale up/down) selon la demande en temps réel",
+      "Garantir 100% de disponibilité du service",
+      "Répliquer les données dans plusieurs régions géographiques",
+      "Chiffrer automatiquement toutes les données stockées"
+    ],
+    "exp": "Élasticité = capacité à augmenter (scale out) ou réduire (scale in) les ressources automatiquement selon la charge. Ex: e-commerce qui scale pendant les soldes. Différent de scalabilité (capacité à scale) et disponibilité (uptime)."
+  },
+  {
+    "id": 51,
+    "cat": "cloud",
+    "q": "Un hyperviseur de type 1 (bare-metal) :",
+    "opts": [
+      "S'exécute directement sur le matériel physique (ex: VMware ESXi, Hyper-V, KVM)",
+      "S'exécute au-dessus d'un OS hôte (ex: VirtualBox, VMware Workstation)",
+      "Gère uniquement les conteneurs Docker",
+      "Nécessite un OS invité pour fonctionner"
+    ],
+    "exp": "Hyperviseur Type 1 (bare-metal) : directement sur le hardware → plus performant. Ex: VMware ESXi, Microsoft Hyper-V, KVM. Type 2 (hosted) : sur un OS hôte → moins performant. Ex: VirtualBox, VMware Workstation."
+  },
+  {
+    "id": 52,
+    "cat": "cloud",
+    "q": "Les conteneurs Docker se distinguent des machines virtuelles par :",
+    "opts": [
+      "Le partage du noyau OS de l'hôte — plus légers (MB vs GB), démarrage rapide (secondes vs minutes)",
+      "Leur incapacité à s'exécuter sur Linux",
+      "Leur besoin d'un hyperviseur de type 1",
+      "Leur isolation complète du matériel physique"
+    ],
+    "exp": "VM : hyperviseur + OS complet par VM (lourds, lents à démarrer). Conteneur : partage le kernel de l'hôte, isole le processus avec namespaces/cgroups. Plus léger, rapide à démarrer. Docker = technologie phare des conteneurs."
+  },
+  {
+    "id": 53,
+    "cat": "cloud",
+    "q": "Kubernetes orchestre :",
+    "opts": [
+      "Le déploiement, la mise à l'échelle automatique et la gestion des conteneurs en cluster",
+      "Le stockage de données dans plusieurs zones géographiques",
+      "La surveillance et l'alerting des applications cloud",
+      "La facturation des ressources cloud utilisées"
+    ],
+    "exp": "Kubernetes (K8s, Google 2014) : gère des Pods (groupes de conteneurs), Services (exposition réseau), Deployments (rolling updates), HPA (auto-scaling). Architecture: master (API server, scheduler) + workers (kubelet, kube-proxy)."
+  },
+  {
+    "id": 54,
+    "cat": "cloud",
+    "q": "AWS Lambda est un service :",
+    "opts": [
+      "Serverless (FaaS) qui exécute du code en réponse à des événements sans gérer de serveurs",
+      "IaaS permettant de louer des VM dans le cloud",
+      "PaaS pour déployer des applications web",
+      "Base de données NoSQL managée"
+    ],
+    "exp": "Lambda (serverless FaaS) : vous déployez uniquement la fonction. AWS gère l'infrastructure, le scaling, la disponibilité. Facturation à l'exécution (ms). Parfait pour event-driven : API Gateway, S3 triggers, SQS. Limite: cold start, max 15min."
+  },
+  {
+    "id": 55,
+    "cat": "cloud",
+    "q": "Le stockage objet (AWS S3, Azure Blob) identifie les données par :",
+    "opts": [
+      "Une clé unique dans un espace plat — idéal pour fichiers media, backups, data lake",
+      "Un chemin hiérarchique comme un système de fichiers traditionnel",
+      "Un identifiant numérique auto-incrémenté",
+      "Une adresse de bloc disque physique"
+    ],
+    "exp": "Object storage : bucket + clé unique = URL d'accès. Pas de hiérarchie réelle (les '/' dans les noms sont simulés). Très scalable, durable (99.999999999% sur S3), bas coût. Idéal data lake, static web, backups. S3 = 2006, révolution cloud."
+  },
+  {
+    "id": 56,
+    "cat": "cloud",
+    "q": "IAM (Identity and Access Management) gère :",
+    "opts": [
+      "Les identités (qui), les permissions (quoi) et les politiques d'accès aux ressources cloud",
+      "La surveillance du trafic réseau entrant et sortant",
+      "La facturation et l'optimisation des coûts cloud",
+      "Le chiffrement automatique des données au repos"
+    ],
+    "exp": "IAM : Users (individus), Groups (ensembles d'utilisateurs), Roles (assumés par services/applications), Policies (JSON definissant permissions). Principe du moindre privilège : n'accorder que les permissions nécessaires."
+  },
+  {
+    "id": 57,
+    "cat": "cloud",
+    "q": "Un CDN (Content Delivery Network) sert à :",
+    "opts": [
+      "Distribuer le contenu depuis des serveurs (PoP) proches de l'utilisateur pour réduire la latence",
+      "Stocker les backups dans plusieurs régions géographiques",
+      "Gérer l'authentification des utilisateurs",
+      "Chiffrer les communications entre serveurs"
+    ],
+    "exp": "CDN (ex: CloudFront, Akamai) : réseau de serveurs edge (PoP - Point of Presence) proches des utilisateurs. Cache les contenus statiques (images, CSS, JS, vidéos). Réduit la latence + la charge sur le serveur d'origine."
+  },
+  {
+    "id": 58,
+    "cat": "cloud",
+    "q": "Le multi-cloud consiste à :",
+    "opts": [
+      "Utiliser simultanément plusieurs fournisseurs cloud (AWS + Azure + GCP) pour éviter le vendor lock-in",
+      "Déployer la même application dans plusieurs régions d'un même provider",
+      "Utiliser uniquement des solutions open-source",
+      "Combiner cloud public et infrastructure on-premise"
+    ],
+    "exp": "Multi-cloud : évite le lock-in, optimise les coûts, améliore la résilience. Complexité : gestion de plusieurs consoles/APIs, sécurité, cohérence. Hybride cloud = cloud public + on-premise (privé). Deux concepts différents."
+  },
+  {
+    "id": 59,
+    "cat": "cyber",
+    "q": "La triade CIA en cybersécurité représente :",
+    "opts": [
+      "Confidentialité (accès limité aux autorisés), Intégrité (données non altérées), Disponibilité (accès quand besoin)",
+      "Contrôle, Identification, Authentification",
+      "Certification, Infrastructure, Architecture",
+      "Chiffrement, Isolation, Audit"
+    ],
+    "exp": "CIA triad = fondements de la sécurité informatique. Confidentialité : ex: chiffrement. Intégrité : ex: hash, signature. Disponibilité : ex: réplication, DDoS protection. Chaque contrôle de sécurité adresse au moins un de ces piliers."
+  },
+  {
+    "id": 60,
+    "cat": "cyber",
+    "q": "Un ransomware :",
+    "opts": [
+      "Chiffre les fichiers de la victime et exige une rançon (souvent en crypto) pour les déchiffrer",
+      "Vole silencieusement les mots de passe sans se manifester",
+      "Ralentit le système en utilisant ses ressources pour miner des cryptomonnaies",
+      "Ouvre une backdoor pour accès distant non autorisé"
+    ],
+    "exp": "Ransomware (ex: WannaCry 2017, Ryuk) : chiffre les données → rançon demandée en Bitcoin. IMPORTANT : payer ne garantit pas la récupération. Prévention : backups hors ligne, patches, EDR, segmentation réseau."
+  },
+  {
+    "id": 61,
+    "cat": "cyber",
+    "q": "Le phishing consiste à :",
+    "opts": [
+      "Tromper les utilisateurs via de faux emails/sites pour voler leurs identifiants ou données sensibles",
+      "Saturer un serveur avec des milliers de requêtes simultanées",
+      "Exploiter une faille dans le code d'une application web",
+      "Intercepter les communications réseau entre deux parties"
+    ],
+    "exp": "Phishing : email imitant une banque/service (spoofing). Sous-types : spear phishing (ciblé), whaling (PDG), smishing (SMS), vishing (voix). Défenses : formation utilisateurs, DMARC/SPF/DKIM, filtres email, MFA."
+  },
+  {
+    "id": 62,
+    "cat": "cyber",
+    "q": "L'authentification MFA (Multi-Factor) requiert :",
+    "opts": [
+      "Au moins deux facteurs parmi : quelque chose que vous savez (MdP), avez (token), êtes (biométrie)",
+      "Un mot de passe très long (>20 caractères)",
+      "Une connexion VPN obligatoire",
+      "Un certificat numérique client"
+    ],
+    "exp": "MFA = combinaison de facteurs différents (pas deux MdP). Ex: MdP + TOTP (Google Authenticator). FIDO2/WebAuthn = standard moderne (passkeys). Réduit drastiquement le risque de compromission même si MdP volé."
+  },
+  {
+    "id": 63,
+    "cat": "cyber",
+    "q": "Le chiffrement asymétrique utilise :",
+    "opts": [
+      "Une paire clé publique (chiffre) / clé privée (déchiffre) — RSA, ECC",
+      "La même clé pour chiffrer et déchiffrer — AES, 3DES",
+      "Un hash irréversible de la donnée",
+      "Un certificat auto-signé"
+    ],
+    "exp": "Asymétrique (RSA, ECC) : clé publique distributable, clé privée secrète. Lent → utilisé pour échange de clés symmétriques. Symétrique (AES-256) : même clé → rapide → chiffrement en masse. TLS combine les deux."
+  },
+  {
+    "id": 64,
+    "cat": "cyber",
+    "q": "L'injection SQL consiste à :",
+    "opts": [
+      "Insérer des commandes SQL malveillantes dans une entrée utilisateur non validée pour manipuler la BD",
+      "Installer un malware via une pièce jointe email",
+      "Saturer la bande passante réseau d'une cible",
+      "Intercepter les cookies de session HTTP"
+    ],
+    "exp": "SQL injection : ' OR '1'='1 dans un formulaire de login → requête toujours vraie. Prévention : requêtes préparées (paramétrisées), ORM, validation d'entrée, moindre privilège sur la BD. Top OWASP depuis 2003."
+  },
+  {
+    "id": 65,
+    "cat": "cyber",
+    "q": "XSS (Cross-Site Scripting) :",
+    "opts": [
+      "Injecte des scripts malveillants dans des pages web vues par d'autres utilisateurs pour voler leurs cookies",
+      "Exploite des failles dans le noyau du système d'exploitation",
+      "Déchiffre des mots de passe via force brute",
+      "Envoie des emails de phishing massifs"
+    ],
+    "exp": "XSS : reflected (lien malveillant), stored (commentaire avec script), DOM-based. Payload : <script>document.cookie</script>. Conséquences : vol de session, keylogging, redirect. Prévention : échapper les sorties HTML, CSP, httpOnly cookies."
+  },
+  {
+    "id": 66,
+    "cat": "cyber",
+    "q": "Zero Trust est une approche de sécurité qui stipule :",
+    "opts": [
+      "'Ne jamais faire confiance, toujours vérifier' — même les utilisateurs internes et les systèmes autorisés",
+      "Que tout le trafic interne est sûr par défaut",
+      "Que seul le périmètre réseau doit être sécurisé",
+      "Que les mots de passe ne sont pas nécessaires avec la biométrie"
+    ],
+    "exp": "Zero Trust (John Kindervag, 2010) : aucune confiance implicite basée sur le réseau. Chaque accès vérifié (identité, device health, contexte). Micro-segmentation. Modèle adapté au cloud/remote work. Contraire de la 'forteresse' périmétrique."
+  },
+  {
+    "id": 67,
+    "cat": "cyber",
+    "q": "Le hashing (SHA-256) produit :",
+    "opts": [
+      "Une empreinte numérique unique et irréversible d'une donnée — modification → hash totalement différent",
+      "Un texte chiffré récupérable avec la clé correspondante",
+      "Une signature numérique vérifiable",
+      "Un certificat SSL pour sécuriser HTTPS"
+    ],
+    "exp": "Hash : deterministe, rapide, irréversible, longueur fixe, effet avalanche (1 bit changé → hash totalement différent). SHA-256 = 256 bits. Utilisé : intégrité fichiers, stockage MdP (avec salting), signatures numériques, blockchain."
+  },
+  {
+    "id": 68,
+    "cat": "cyber",
+    "q": "Le pentest (test de pénétration) vise à :",
+    "opts": [
+      "Identifier les failles de sécurité d'un système en simulant des attaques réelles (white/grey/black box)",
+      "Installer des logiciels de surveillance sur les employés",
+      "Auditer la conformité RGPD de l'entreprise",
+      "Configurer automatiquement les firewalls"
+    ],
+    "exp": "Pentest phases : Reconnaissance → Scan → Exploitation → Post-exploitation → Rapport. White-box (accès code), grey-box (info partielle), black-box (rien). Bug bounty = pentest continu par la communauté. Légal uniquement avec autorisation."
+  },
+  {
+    "id": 69,
+    "cat": "bd",
+    "q": "La clé primaire (PRIMARY KEY) :",
+    "opts": [
+      "Identifie de façon unique et non-null chaque enregistrement dans une table",
+      "Référence la clé primaire d'une autre table",
+      "Indexe automatiquement les colonnes les plus utilisées",
+      "Assure l'unicité mais accepte les valeurs NULL"
+    ],
+    "exp": "PK : unicité + NOT NULL. Peut être simple (1 colonne) ou composite (plusieurs colonnes). Auto-incrémentée en pratique (SERIAL, AUTO_INCREMENT). Chaque table doit avoir une PK. BASE de l'intégrité relationnelle."
+  },
+  {
+    "id": 70,
+    "cat": "bd",
+    "q": "La normalisation d'une base de données vise à :",
+    "opts": [
+      "Éliminer la redondance et les anomalies (insertion, mise à jour, suppression) en décomposant les tables",
+      "Améliorer les performances de lecture en dupliquant les données",
+      "Stocker les données en format JSON non structuré",
+      "Réduire la taille physique des fichiers de la BD"
+    ],
+    "exp": "Normalisation : 1NF (atomicité), 2NF (dépendance totale PK), 3NF (pas de dépendance transitive), BCNF. Réduit la redondance mais augmente les JOINs. Dénormalisation = compromis volontaire pour la performance."
+  },
+  {
+    "id": 71,
+    "cat": "bd",
+    "q": "INNER JOIN retourne :",
+    "opts": [
+      "Uniquement les lignes ayant des correspondances dans les DEUX tables (intersection)",
+      "Toutes les lignes de la table gauche + les correspondances de la table droite",
+      "Toutes les lignes des deux tables (union)",
+      "Uniquement les lignes sans correspondance (différence symétrique)"
+    ],
+    "exp": "INNER JOIN = intersection. LEFT JOIN = toutes lignes gauche + matching droite (NULL si absent). RIGHT JOIN = inverse de LEFT. FULL OUTER JOIN = toutes lignes des deux. CROSS JOIN = produit cartésien."
+  },
+  {
+    "id": 72,
+    "cat": "bd",
+    "q": "Une transaction ACID garantit :",
+    "opts": [
+      "Atomicité (tout ou rien), Cohérence (état valide), Isolation (transactions indépendantes), Durabilité (persistance)",
+      "Accès, Contrôle, Intégrité, Distribution",
+      "Authentification, Chiffrement, Index, Data-mining",
+      "Archivage, Compression, Import, Distribution"
+    ],
+    "exp": "ACID : A=atomicité (rollback si échec), C=cohérence (contraintes respectées), I=isolation (niveaux: READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE), D=durabilité (journal WAL). NoSQL sacrifie souvent ACID pour la performance (BASE)."
+  },
+  {
+    "id": 73,
+    "cat": "bd",
+    "q": "GROUP BY avec HAVING en SQL :",
+    "opts": [
+      "GROUP BY regroupe les lignes, HAVING filtre les groupes (comme WHERE mais pour les agrégats)",
+      "GROUP BY trie les résultats, HAVING limite le nombre de lignes",
+      "Les deux sont interchangeables avec WHERE",
+      "GROUP BY supprime les doublons, HAVING les sélectionne"
+    ],
+    "exp": "WHERE filtre AVANT agrégation. HAVING filtre APRÈS. Ex: SELECT dept, COUNT(*) FROM emp GROUP BY dept HAVING COUNT(*) > 5. Erreur courante : utiliser WHERE pour filtrer sur une fonction d'agrégat → utiliser HAVING."
+  },
+  {
+    "id": 74,
+    "cat": "bd",
+    "q": "Un index B-Tree :",
+    "opts": [
+      "Structure d'arbre équilibrée optimisant recherche, insertion et suppression en O(log n) — défaut dans la plupart des SGBD",
+      "Table de hachage optimisée uniquement pour les recherches exactes en O(1)",
+      "Index plein texte pour les recherches full-text",
+      "Bitmap index pour les colonnes à faible cardinalité"
+    ],
+    "exp": "B-Tree : nœuds triés, feuilles chaînées. Efficace pour =, <, >, BETWEEN, LIKE 'abc%'. Hash : O(1) mais uniquement pour =, pas de range queries. Bitmap : colonnes peu distinctes (sexe, statut). Utilisé dans l'entrepôt de données."
+  },
+  {
+    "id": 75,
+    "cat": "bd",
+    "q": "Redis est une base de données :",
+    "opts": [
+      "Clé-valeur in-memory ultra-rapide — cache, sessions, compteurs, files de messages",
+      "Orientée documents (JSON) pour les applications web",
+      "Orientée colonnes pour l'analytique Big Data",
+      "Graphe pour les réseaux sociaux et recommandations"
+    ],
+    "exp": "Redis (Remote Dictionary Server) : sub-milliseconde car tout en RAM. Structures: strings, lists, sets, sorted sets, hashes, streams. Persistance optionnelle (RDB snapshots, AOF). Cas d'usage: cache (sessions, pages), pub/sub, leaderboards."
+  },
+  {
+    "id": 76,
+    "cat": "bd",
+    "q": "MongoDB est une base de données :",
+    "opts": [
+      "Orientée documents — stocke des données en BSON (JSON binaire) sans schéma fixe",
+      "Orientée colonnes pour les requêtes analytiques",
+      "Relationnelle avec support SQL natif",
+      "Graphe pour les relations complexes"
+    ],
+    "exp": "MongoDB : documents BSON flexibles (schéma-less). Collections = tables, documents = lignes. Requêtes: db.users.find({age: {$gt: 25}}). Sharding natif. Idéal: catalogues, CMS, applications web. Pas pour données très liées (utilisez SQL)."
+  },
+  {
+    "id": 77,
+    "cat": "bd",
+    "q": "Le partitionnement horizontal (sharding) consiste à :",
+    "opts": [
+      "Diviser les lignes d'une table sur plusieurs serveurs selon une clé de partition (range, hash, list)",
+      "Diviser les colonnes d'une table sur plusieurs serveurs",
+      "Créer plusieurs copies identiques de la table",
+      "Compresser les données pour réduire l'espace de stockage"
+    ],
+    "exp": "Sharding horizontal : lignes réparties sur des shards (serveurs). Clé de shard = critique (éviter hot spots). Partitionnement vertical = colonnes séparées (ex: colonnes rarement accédées). Le partitionnement améliore performance + scalabilité."
+  },
+  {
+    "id": 78,
+    "cat": "bd",
+    "q": "OLAP (Online Analytical Processing) est conçu pour :",
+    "opts": [
+      "L'analyse multidimensionnelle de grandes quantités de données historiques (cubes de données)",
+      "Les transactions CRUD rapides en temps réel (OLTP)",
+      "Le stockage de données non structurées",
+      "La réplication de données entre datacenters"
+    ],
+    "exp": "OLAP (Data Warehouse) : requêtes complexes sur grands volumes, lecture intensive, données historiques. Ex: cubes (dimensions: temps, produit, région). OLTP (base opérationnelle) : INSERT/UPDATE/DELETE rapides, normalisé. Star/snowflake schema pour OLAP."
+  },
+  {
+    "id": 79,
+    "cat": "reseaux",
+    "q": "Le modèle OSI comporte :",
+    "opts": [
+      "7 couches : Physique, Liaison, Réseau, Transport, Session, Présentation, Application",
+      "4 couches : Accès réseau, Internet, Transport, Application (modèle TCP/IP)",
+      "5 couches uniquement",
+      "3 couches : Infrastructure, Service, Application"
+    ],
+    "exp": "OSI (de bas en haut): 1-Physique (bits), 2-Liaison (MAC, trames), 3-Réseau (IP, paquets), 4-Transport (TCP/UDP, segments), 5-Session, 6-Présentation, 7-Application (HTTP, DNS). Mnémo: 'Pourquoi Les Réseaux Tentent-ils Sans Peine d'Améliorer ?'"
+  },
+  {
+    "id": 80,
+    "cat": "reseaux",
+    "q": "TCP vs UDP — la principale différence est :",
+    "opts": [
+      "TCP est orienté connexion et fiable (ACK, retransmission), UDP est non-connecté et rapide (sans garantie)",
+      "TCP est plus rapide, UDP est plus fiable",
+      "TCP utilise IPv6, UDP utilise IPv4",
+      "TCP est pour le streaming, UDP pour le web"
+    ],
+    "exp": "TCP : 3-way handshake (SYN, SYN-ACK, ACK), garantie de livraison, ordre, contrôle de flux. Idéal : HTTP/S, email, FTP. UDP : pas de connexion, pas d'ACK. Idéal : streaming vidéo, DNS, gaming, VoIP (tolérants à la perte, sensibles à la latence)."
+  },
+  {
+    "id": 81,
+    "cat": "reseaux",
+    "q": "DNS (Domain Name System) traduit :",
+    "opts": [
+      "Un nom de domaine (ex: www.google.com) en adresse IP numérique (ex: 142.250.74.46)",
+      "Une adresse IP privée en adresse IP publique",
+      "Un nom d'utilisateur en identifiant de session",
+      "Un protocole HTTP en HTTPS"
+    ],
+    "exp": "DNS : résolution hiérarchique. Résolveur → Root server (.com, .fr) → TLD server → Authoritative server → IP. TTL (cache). Types d'enregistrements: A (IPv4), AAAA (IPv6), MX (mail), CNAME (alias), TXT (SPF, DKIM)."
+  },
+  {
+    "id": 82,
+    "cat": "reseaux",
+    "q": "HTTPS ajoute à HTTP :",
+    "opts": [
+      "Un chiffrement TLS (Transport Layer Security) assurant confidentialité et intégrité (port 443)",
+      "Une compression des données pour accélérer le transfert",
+      "Une authentification par nom d'utilisateur et mot de passe",
+      "Un cache côté client pour les pages statiques"
+    ],
+    "exp": "HTTPS = HTTP + TLS. TLS (successor of SSL) : 1) Handshake (échange de clés, certificat), 2) Chiffrement symétrique (AES) pour les données. Certificat = garantit l'identité du serveur (signé par une CA). HSTS force HTTPS."
+  },
+  {
+    "id": 83,
+    "cat": "reseaux",
+    "q": "NAT (Network Address Translation) :",
+    "opts": [
+      "Traduit les adresses IP privées (192.168.x.x) en adresses publiques pour accéder à internet",
+      "Chiffre le trafic réseau entre deux réseaux",
+      "Distribue les requêtes entre plusieurs serveurs",
+      "Filtre le trafic malveillant comme un firewall"
+    ],
+    "exp": "NAT : permet à un réseau local (adresses RFC 1918: 10.x.x.x, 172.16-31.x.x, 192.168.x.x) de partager une seule IP publique. Table de translation (IP privée:port → IP publique:port). Masque Architecture interne. Palliatif à l'épuisement IPv4."
+  },
+  {
+    "id": 84,
+    "cat": "reseaux",
+    "q": "IPv4 utilise des adresses de :",
+    "opts": [
+      "32 bits (4 octets notés en décimal pointé) — 2^32 ≈ 4,3 milliards d'adresses",
+      "128 bits — 2^128 adresses pratiquement illimitées",
+      "16 bits — 65 536 adresses",
+      "64 bits — 2^64 adresses"
+    ],
+    "exp": "IPv4 : ex: 192.168.1.1 = 4 octets × 8 bits = 32 bits. Épuisement en 2011 → IPv6 128 bits (ex: 2001:0db8:85a3::8a2e:0370:7334). IPv6 : notation hexadécimale, pas de NAT nécessaire, IPsec intégré, auto-configuration."
+  },
+  {
+    "id": 85,
+    "cat": "reseaux",
+    "q": "DHCP (Dynamic Host Configuration Protocol) :",
+    "opts": [
+      "Attribue automatiquement une adresse IP, masque, passerelle et DNS aux appareils sur le réseau",
+      "Traduit les noms de domaine en adresses IP",
+      "Synchronise l'heure entre les serveurs du réseau",
+      "Chiffre les communications entre client et serveur"
+    ],
+    "exp": "DHCP processus DORA : Discover (broadcast) → Offer (serveur propose IP) → Request (client accepte) → Acknowledge (serveur confirme). Bail (lease) avec durée. Évite la configuration manuelle sur chaque appareil. Critique pour les réseaux d'entreprise."
+  },
+  {
+    "id": 86,
+    "cat": "complexite",
+    "q": "La notation Big O représente :",
+    "opts": [
+      "La borne supérieure de la complexité — comportement dans le pire cas quand n → ∞",
+      "La complexité exacte pour toutes les entrées",
+      "Le temps d'exécution moyen mesuré en secondes",
+      "Le nombre d'opérations minimal (meilleur cas)"
+    ],
+    "exp": "Big O = asymptotique, pire cas. Big Ω = meilleur cas. Big Θ = cas moyen. On ignore les constantes et termes dominés : O(3n² + 5n + 2) = O(n²). Permet de comparer des algorithmes indépendamment du matériel."
+  },
+  {
+    "id": 87,
+    "cat": "complexite",
+    "q": "La recherche binaire (dichotomie) a une complexité de :",
+    "opts": [
+      "O(log n) — divise l'espace de recherche par 2 à chaque étape (nécessite tableau trié)",
+      "O(n) — parcourt tous les éléments dans le pire cas",
+      "O(n²) — compare chaque élément avec tous les autres",
+      "O(1) — accès direct par index"
+    ],
+    "exp": "Dichotomie : tableau trié. Compare x avec milieu → si plus grand, cherche dans la moitié droite, sinon gauche. T(n) = T(n/2) + O(1) → O(log n). 1 million d'éléments → max 20 comparaisons (log₂(10⁶) ≈ 20)."
+  },
+  {
+    "id": 88,
+    "cat": "complexite",
+    "q": "Merge sort a une complexité temporelle de :",
+    "opts": [
+      "O(n log n) dans TOUS les cas (meilleur, moyen, pire) — algorithme de tri stable",
+      "O(n²) dans le pire cas comme insertion sort",
+      "O(n) pour les données déjà presque triées",
+      "O(log n) grâce à la récursivité divide & conquer"
+    ],
+    "exp": "Merge sort : divise en 2 moitiés récursivement, merge les moitiés triées. T(n) = 2T(n/2) + O(n) → O(n log n). Stable, optimal pour les comparaisons. Inconvénient : O(n) espace auxiliaire. Quicksort : O(n log n) moy mais O(n²) pire."
+  },
+  {
+    "id": 89,
+    "cat": "complexite",
+    "q": "La classe P contient les problèmes :",
+    "opts": [
+      "Solvables en temps polynomial déterministe O(n^k) — considérés comme 'traitables'",
+      "Vérifiables en temps polynomial mais pas nécessairement solvables",
+      "Pour lesquels aucun algorithme connu n'existe",
+      "Solubles uniquement sur un ordinateur quantique"
+    ],
+    "exp": "P = polynomial time (Polynomial). NP = Non-deterministic Polynomial (vérifiable en polynomial). P ⊆ NP. Question ouverte : P = NP ? NP-complet : les plus difficiles dans NP (SAT, TSP décisionnel). NP-difficile : au moins aussi durs que NP-complet."
+  },
+  {
+    "id": 90,
+    "cat": "complexite",
+    "q": "L'algorithme de Dijkstra pour les plus courts chemins :",
+    "opts": [
+      "O((V+E)log V) avec une file de priorité — ne gère pas les poids négatifs",
+      "O(V³) — compare toutes les paires de sommets",
+      "O(V+E) — identique à BFS",
+      "O(V×E) — comme Bellman-Ford"
+    ],
+    "exp": "Dijkstra : greedy, file de priorité (min-heap). Ne fonctionne PAS avec poids négatifs. Bellman-Ford O(V×E) gère les poids négatifs. Floyd-Warshall O(V³) pour tous les pairs. BFS O(V+E) pour graphes non pondérés."
+  },
+  {
+    "id": 91,
+    "cat": "complexite",
+    "q": "Si le temps d'exécution quadruple quand la taille des données double, l'algorithme est :",
+    "opts": [
+      "O(n²) — quadratique : T(2n) = 4×T(n) car (2n)² = 4n²",
+      "O(n) — linéaire : T(2n) = 2×T(n)",
+      "O(n log n) — quasi-linéaire",
+      "O(2^n) — exponentiel"
+    ],
+    "exp": "Analyse par substitution : T(2n)/T(n) = ratio. ×2 → O(n) linéaire. ×4 → O(n²) quadratique. ×8 → O(n³) cubique. ×2 mais croissance lente → O(n log n). Méthode pratique pour identifier la complexité expérimentalement."
+  },
+  {
+    "id": 92,
+    "cat": "complexite",
+    "q": "La complexité O(n!) caractérise :",
+    "opts": [
+      "Des algorithmes qui énumèrent toutes les permutations — ex: TSP force brute (Voyageur de commerce)",
+      "Des algorithmes qui divisent par 2 à chaque étape",
+      "Des algorithmes avec deux boucles imbriquées",
+      "Des algorithmes récursifs avec embranchement binaire"
+    ],
+    "exp": "O(n!) = factoriel. 10! = 3,628,800. 20! ≈ 2.4 × 10^18. Croissance explosive. TSP : n villes → n! chemins à évaluer. Rendu NP-complet. Solutions approchées : algorithmes génétiques, Branch & Bound, heuristiques."
+  },
+  {
+    "id": 93,
+    "cat": "complexite",
+    "q": "DFS et BFS sur un graphe ont tous deux une complexité de :",
+    "opts": [
+      "O(V+E) — chaque sommet et chaque arête est visité exactement une fois",
+      "O(V²) — compare chaque sommet avec tous les autres",
+      "O(V×log V) — grâce à la file de priorité",
+      "O(E) — ne dépend que du nombre d'arêtes"
+    ],
+    "exp": "DFS (pile/récursion) et BFS (file FIFO) : O(V+E). V=sommets, E=arêtes. BFS garantit le plus court chemin (en nombre d'arêtes) sur graphes non pondérés. DFS utile pour détection de cycles, tri topologique, composantes connexes."
+  },
+  {
+    "id": 94,
+    "cat": "complexite",
+    "q": "Un problème NP-complet est :",
+    "opts": [
+      "Un problème dans NP auquel TOUS les problèmes NP peuvent être réduits en temps polynomial",
+      "Un problème impossible à résoudre",
+      "Un problème solvable uniquement avec un ordinateur quantique",
+      "Un problème résolu en temps constant O(1)"
+    ],
+    "exp": "NP-complet = NP ∩ NP-difficile. Premier NP-complet prouvé : SAT (Cook, 1971). Autres: clique, coloration graphe, sac à dos décisionnel, vertex cover. Si P=NP, tous seraient résolubles en polynomial. Résoudre un NP-complet → résoudre tous les NP."
+  },
+  {
+    "id": 95,
+    "cat": "java",
+    "q": "Le type 'int' en Java est encodé sur :",
+    "opts": [
+      "32 bits — valeurs de -2 147 483 648 à 2 147 483 647",
+      "16 bits — valeurs de -32 768 à 32 767",
+      "64 bits — valeurs de -2^63 à 2^63-1",
+      "8 bits — valeurs de -128 à 127"
+    ],
+    "exp": "Java types primitifs : byte=8b, short=16b, int=32b, long=64b, float=32b, double=64b, char=16b, boolean=1b. int est le plus utilisé. long pour grands entiers. Integer (wrapper) vs int (primitif) : autoboxing gère la conversion."
+  },
+  {
+    "id": 96,
+    "cat": "java",
+    "q": "La signature complète de la méthode main Java est :",
+    "opts": [
+      "public static void main(String[] args)",
+      "public void main(String args)",
+      "static public int main(String args[])",
+      "void main(String[] args)"
+    ],
+    "exp": "public : accessible de partout. static : appelable sans instancier la classe. void : ne retourne rien. String[] args : tableau de chaînes pour les arguments de ligne de commande. Toute déviation = la JVM ne reconnaît pas le point d'entrée."
+  },
+  {
+    "id": 97,
+    "cat": "java",
+    "q": "7 / 2 en Java donne :",
+    "opts": [
+      "3 — division entière (les deux opérandes sont des int, la partie décimale est tronquée)",
+      "3.5 — division réelle",
+      "3.0 — division réelle avec cast automatique",
+      "Erreur de compilation"
+    ],
+    "exp": "Division entière en Java : int/int = int. 7/2 = 3 (pas 3.5). Pour obtenir 3.5 : (double)7/2 ou 7.0/2 ou 7/(double)2. Attention aux bugs silencieux liés à la division entière !"
+  },
+  {
+    "id": 98,
+    "cat": "java",
+    "q": "La boucle do-while se distingue par :",
+    "opts": [
+      "Son corps s'exécute au minimum une fois avant de vérifier la condition (post-test)",
+      "Sa condition est vérifiée avant chaque itération comme la boucle while",
+      "Elle ne peut pas contenir de break ou continue",
+      "Elle est identique à la boucle while"
+    ],
+    "exp": "do { corps; } while(condition); — le corps s'exécute d'abord, puis la condition est vérifiée. Utile quand on veut au moins une exécution (ex: menu). while : pré-test (peut ne jamais s'exécuter). for : nombre d'itérations connu."
+  },
+  {
+    "id": 99,
+    "cat": "java",
+    "q": "Une classe abstraite en Java :",
+    "opts": [
+      "Ne peut pas être instanciée et peut avoir des méthodes abstraites (sans corps) et concrètes (avec corps)",
+      "Ne peut avoir aucune méthode concrète (avec implémentation)",
+      "Peut être instanciée mais ne peut pas être héritée",
+      "Est identique à une interface"
+    ],
+    "exp": "Classe abstraite : keyword abstract. Ne peut pas faire new MaClasse(). Peut avoir attributs d'instance, constructeur, méthodes concrètes + abstraites. Interface (Java 8+) : méthodes default. Différence : classe abstraite = 'est un', interface = 'peut faire'."
+  },
+  {
+    "id": 100,
+    "cat": "java",
+    "q": "Le polymorphisme en Java permet :",
+    "opts": [
+      "À un objet de se comporter différemment selon son type réel à l'exécution (late binding)",
+      "D'hériter de plusieurs classes simultanément",
+      "De définir plusieurs méthodes avec le même nom (surcharge uniquement)",
+      "D'accéder aux membres privés d'une classe"
+    ],
+    "exp": "Polymorphisme runtime : Animal a = new Chien(); a.parler() → appelle Chien.parler(). Basé sur le type réel (dynamic dispatch). Surcharge = polymorphisme compile-time (même nom, paramètres différents). Surcharge + Redéfinition = polymorphisme Java."
+  },
+  {
+    "id": 101,
+    "cat": "java",
+    "q": "Les checked exceptions en Java doivent être :",
+    "opts": [
+      "Déclarées avec 'throws' dans la signature OU capturées dans un bloc try-catch",
+      "Ignorées — Java les gère automatiquement",
+      "Uniquement utilisées dans les interfaces",
+      "Convertis en RuntimeException avant propagation"
+    ],
+    "exp": "Hiérarchie : Throwable → Error (OutOfMemoryError, grave) + Exception. Exception → checked (IOException, SQLException : déclarées/capturées obligatoire) + RuntimeException (NullPointer, ArrayIndexOutOfBounds : unchecked, optionnel)."
+  },
+  {
+    "id": 102,
+    "cat": "java",
+    "q": "Le bloc 'finally' en Java s'exécute :",
+    "opts": [
+      "Toujours — qu'une exception soit levée ou non, même si un return est dans try/catch",
+      "Uniquement si une exception est levée",
+      "Uniquement si aucune exception n'est levée",
+      "Jamais si une exception non capturée est lancée"
+    ],
+    "exp": "finally s'exécute toujours (sauf System.exit() ou crash JVM). Utilisé pour libérer des ressources (fermer fichiers, connexions BD). Java 7+ : try-with-resources (AutoCloseable) ferme automatiquement sans finally."
+  },
+  {
+    "id": 103,
+    "cat": "java",
+    "q": "HashMap en Java :",
+    "opts": [
+      "Stocke des paires clé-valeur avec accès O(1) moyen via table de hachage — pas d'ordre garanti",
+      "Maintient les clés triées dans l'ordre naturel comme TreeMap",
+      "Maintient l'ordre d'insertion comme LinkedHashMap",
+      "Permet les clés en double contrairement à TreeMap"
+    ],
+    "exp": "HashMap : O(1) get/put en moyenne. Clés uniques (null accepté, 1 fois). Thread-unsafe → utiliser ConcurrentHashMap. TreeMap : O(log n), clés triées. LinkedHashMap : O(1), ordre insertion. HashSet = HashMap avec valeurs ignorées."
+  },
+  {
+    "id": 104,
+    "cat": "java",
+    "q": "== en Java compare :",
+    "opts": [
+      "Les références (adresses mémoire) pour les objets, les valeurs pour les types primitifs",
+      "Toujours les contenus des objets comme .equals()",
+      "Toujours les adresses mémoire y compris pour int, double",
+      "Les contenus uniquement si les objets implémentent Comparable"
+    ],
+    "exp": "Bug classique : String a = new String(\"hello\"); String b = new String(\"hello\"); a == b → FALSE (références différentes). a.equals(b) → TRUE (contenu identique). String pool : \"hello\" == \"hello\" → TRUE (même référence en pool). Toujours utiliser .equals() pour les objets."
+  },
+  {
+    "id": 105,
+    "cat": "java",
+    "q": "StringBuilder en Java est préféré à String pour :",
+    "opts": [
+      "Concaténer des chaînes en boucle — String est immuable (chaque + crée un nouvel objet)",
+      "Stocker des chaînes très longues (>1000 caractères)",
+      "Les opérations multithread (StringBuffer est thread-safe)",
+      "Comparer des chaînes avec .equals()"
+    ],
+    "exp": "String immuable : 'a' + 'b' + 'c' crée 3 objets intermédiaires. StringBuilder mutable : append() modifie en place, O(1) amorti. StringBuffer = StringBuilder thread-safe (plus lent). En boucle de 1000 concaténations : StringBuilder 1000x plus rapide."
+  },
+  {
+    "id": 106,
+    "cat": "java",
+    "q": "Le mot-clé 'synchronized' en Java :",
+    "opts": [
+      "Rend une méthode ou un bloc thread-safe en empêchant l'accès concurrent (verrou sur l'objet)",
+      "Rend l'exécution de la méthode asynchrone",
+      "Garantit l'exécution dans un thread dédié",
+      "Désactive la gestion des exceptions"
+    ],
+    "exp": "synchronized : seul un thread à la fois peut exécuter le bloc/méthode synchronisée sur un même objet. Risque : deadlock si threads s'attendent mutuellement. Alternative : java.util.concurrent (Lock, Semaphore, ConcurrentHashMap, AtomicInteger)."
+  },
+  {
+    "id": 107,
+    "cat": "java",
+    "q": "JDK, JRE et JVM diffèrent par :",
+    "opts": [
+      "JVM exécute le bytecode, JRE = JVM + bibliothèques, JDK = JRE + outils de développement (javac, javadoc)",
+      "JDK exécute le bytecode, JVM compile le code source, JRE débogage",
+      "Les trois sont interchangeables",
+      "JRE est inclus dans JVM, JDK est séparé"
+    ],
+    "exp": "JVM (Java Virtual Machine) : exécute le bytecode .class, gère mémoire/GC. JRE (Java Runtime Environment) : JVM + libraries standard (rt.jar). JDK (Java Development Kit) : JRE + compilateur javac + débogueur jdb + javadoc + autres outils."
+  },
+  {
+    "id": 108,
+    "cat": "python",
+    "q": "Python a été inventé par :",
+    "opts": [
+      "Guido van Rossum (1991) — nommé d'après Monty Python (pas le serpent)",
+      "James Gosling (qui a créé Java)",
+      "Bjarne Stroustrup (qui a créé C++)",
+      "Dennis Ritchie (qui a créé C)"
+    ],
+    "exp": "Guido van Rossum crée Python en 1991 (CWI, Pays-Bas). Python 2.0 (2000), Python 3.0 (2008). R = Ross Ihaka + Robert Gentleman (années 1990, Université Auckland). Java = James Gosling (Sun, 1995)."
+  },
+  {
+    "id": 109,
+    "cat": "python",
+    "q": "Que renvoie l'expression 3 * 1**3 en Python ?",
+    "opts": [
+      "3 — car ** a priorité sur * : 1**3=1 d'abord, puis 3*1=3",
+      "27 — car Python évalue de gauche à droite",
+      "1 — car la puissance s'applique à tout",
+      "9 — car 3**3=27 puis /3=9"
+    ],
+    "exp": "Priorité des opérateurs Python : ** > * > +. Donc 3 * (1**3) = 3 * 1 = 3. Attention au piège : 2**3**2 = 2**(3**2) = 2**9 = 512 car ** est associatif à droite."
+  },
+  {
+    "id": 110,
+    "cat": "python",
+    "q": "True + False + True * 5 en Python donne :",
+    "opts": [
+      "6 — True=1, False=0 : 1 + 0 + (1×5) = 6",
+      "5 — True compte comme 0 dans les additions",
+      "2 — seulement les True sont comptés",
+      "Erreur de type — ne peut pas additionner bool et int"
+    ],
+    "exp": "En Python, bool est une sous-classe d'int : True=1, False=0. Priorité : True * 5 = 5 d'abord, puis 1 + 0 + 5 = 6. C'est un comportement hérité de l'histoire de Python (bool ajouté en Python 2.3)."
+  },
+  {
+    "id": 111,
+    "cat": "python",
+    "q": "Si une fonction Python n'a pas d'instruction 'return', elle renvoie :",
+    "opts": [
+      "None — la valeur nulle implicite de Python",
+      "0 — valeur par défaut pour les fonctions sans retour",
+      "False — valeur booléenne par défaut",
+      "Une exception TypeError"
+    ],
+    "exp": "None = valeur nulle Python (comme null en Java/C#). Toute fonction sans return (ou avec return seul) renvoie None. Test : if result is None (et non if result == None). None est singleton → utiliser 'is' pas '=='."
+  },
+  {
+    "id": 112,
+    "cat": "python",
+    "q": "La différence entre une liste et un tuple en Python :",
+    "opts": [
+      "Liste = mutable (modifiable après création), Tuple = immuable (non modifiable) — tuple plus rapide",
+      "Liste = immuable, Tuple = mutable — inverse des noms",
+      "Les deux sont immuables mais tuple est plus rapide",
+      "Les deux sont identiques, différence de syntaxe uniquement"
+    ],
+    "exp": "list [1,2,3] : mutable (append, remove, sort). tuple (1,2,3) : immuable (hashable → peut être clé de dict). Tuple : plus rapide à créer et accéder, moins de mémoire. Utiliser tuple pour données fixes (coordonnées, RGB)."
+  },
+  {
+    "id": 113,
+    "cat": "python",
+    "q": "re.match() et re.search() diffèrent par :",
+    "opts": [
+      "match() cherche uniquement au DÉBUT de la chaîne, search() cherche n'importe où",
+      "search() cherche uniquement au début, match() cherche partout",
+      "Les deux sont identiques",
+      "match() est plus lent car il scanne toute la chaîne"
+    ],
+    "exp": "re.match(r'\\d+', '42abc') → match (début). re.match(r'\\d+', 'abc42') → None. re.search(r'\\d+', 'abc42') → match (trouve 42 au milieu). findall() retourne toutes les occurrences. fullmatch() nécessite que tout corresponde."
+  },
+  {
+    "id": 114,
+    "cat": "python",
+    "q": "vec[-1] sur une liste Python [1, 10, 20, 30, 4, 40] retourne :",
+    "opts": [
+      "40 — le dernier élément (indexation négative compte depuis la fin)",
+      "1 — le premier élément",
+      "Erreur d'index",
+      "None — indice non existant"
+    ],
+    "exp": "Indices négatifs Python : -1=dernier, -2=avant-dernier, etc. vec[-1]=40, vec[-2]=4, vec[-6]=1. Très pratique pour accéder à la fin sans calculer len(vec)-1. Fonctionne aussi pour les slices : vec[:-1] = tout sauf le dernier."
+  },
+  {
+    "id": 115,
+    "cat": "python",
+    "q": "np.mean(np.array([1, 2, 3, 4, 5])) renvoie :",
+    "opts": [
+      "3.0 — la moyenne (1+2+3+4+5)/5 = 15/5 = 3",
+      "5 — le maximum",
+      "2 — la valeur médiane",
+      "1.5 — la variance"
+    ],
+    "exp": "np.mean() = somme/n. np.median() = valeur centrale. np.std() = écart-type. np.var() = variance. np.sum() = somme. axis=0 → par colonne (sur les lignes), axis=1 → par ligne (sur les colonnes). NaN → utiliser np.nanmean()."
+  },
+  {
+    "id": 116,
+    "cat": "python",
+    "q": "Les boucles for et while en Python peuvent avoir un bloc :",
+    "opts": [
+      "'else' — qui s'exécute si la boucle se termine normalement (sans break)",
+      "'finally' — pour libérer les ressources",
+      "'except' — pour gérer les exceptions",
+      "'default' — si aucune itération n'est effectuée"
+    ],
+    "exp": "for x in range(5): ... else: print('fini') → 'fini' s'affiche si pas de break. Utile : while cherche(item): if trouvé: break else: print('pas trouvé'). Le else ne s'exécute PAS si la boucle est interrompue par break."
+  },
+  {
+    "id": 117,
+    "cat": "python",
+    "q": "if __name__ == '__main__': exécute le code :",
+    "opts": [
+      "Uniquement quand le script est lancé directement (pas quand importé comme module)",
+      "Seulement si le script est en mode debug",
+      "Toujours, que ce soit importé ou lancé directement",
+      "Uniquement en environnement de production"
+    ],
+    "exp": "__name__ = '__main__' quand le script est exécuté directement. __name__ = 'nom_module' quand importé. Permet d'avoir du code de test/main qui ne s'exécute pas lors d'un import. Pattern indispensable en Python."
+  },
+  {
+    "id": 118,
+    "cat": "python",
+    "q": "Pour créer un vecteur en R, on utilise :",
+    "opts": [
+      "c(1, 2, 3) — la fonction c() (combine) est la méthode standard",
+      "vector(1, 2, 3) — fonction spécifique aux vecteurs",
+      "list(1, 2, 3) — crée une liste R",
+      "array(1, 2, 3) — crée un tableau multidimensionnel"
+    ],
+    "exp": "R : c() combine n'importe quel nombre d'éléments en vecteur. Ex: c(1,2,3), c('a','b'), c(TRUE,FALSE). vector() crée un vecteur vide d'un type et longueur donnés. list() crée une liste (peut avoir types mixtes). seq(1,10,2) = séquence."
+  },
+  {
+    "id": 119,
+    "cat": "python",
+    "q": "summary() en R fournit :",
+    "opts": [
+      "Un résumé statistique (min, Q1, médiane, moyenne, Q3, max) pour chaque colonne",
+      "Uniquement la moyenne et l'écart-type",
+      "Les premières lignes du dataframe comme head()",
+      "Le nombre de lignes et colonnes comme dim()"
+    ],
+    "exp": "summary(df) : statistiques par colonne. Numérique : min, Q1, médiane, moyenne, Q3, max. Facteur : comptage par niveau. str(df) = structure (types, aperçu). head(df, 10) = 10 premières lignes. dim(df) = (nrows, ncols)."
+  },
+  {
+    "id": 120,
+    "cat": "python",
+    "q": "En R, data.frame() se distingue de matrix() par :",
+    "opts": [
+      "data.frame() accepte des colonnes de types variés (num, char, factor), matrix() exige un seul type",
+      "matrix() est plus rapide pour les calculs statistiques",
+      "data.frame() est immuable, matrix() est modifiable",
+      "Les deux sont identiques dans R moderne"
+    ],
+    "exp": "matrix : tous les éléments du MÊME type (R coerce si besoin). data.frame : chaque colonne peut avoir son type (num, character, factor, logical). Tibble (tidyverse) = version moderne de data.frame. is.data.frame(), is.matrix() pour vérifier."
+  },
+  {
+    "id": 121,
+    "cat": "python",
+    "q": "which(tab == 5) en R sur tab = c(5, 4, 3, 2, 1) retourne :",
+    "opts": [
+      "1 — l'indice (position) du premier élément égal à 5 (R indexe à partir de 1)",
+      "5 — la valeur trouvée",
+      "c(1,5) — la position et la valeur",
+      "TRUE — si 5 existe dans le vecteur"
+    ],
+    "exp": "which() retourne les INDICES (positions) des éléments TRUE. R indexe à partir de 1 (contrairement à Python qui commence à 0). tab[1]=5 → which(tab==5) = c(1). which(tab>3) → indices des éléments >3. any(tab==5) → TRUE/FALSE."
+  },
+  {
+    "id": 122,
+    "cat": "python",
+    "q": "rep(c(2, 3), times = 3) en R produit :",
+    "opts": [
+      "c(2,3,2,3,2,3) — répète le vecteur entier 3 fois",
+      "c(2,2,2,3,3,3) — répète chaque élément 3 fois (each=3)",
+      "c(2,3) — ne change rien",
+      "Erreur : mauvais paramètre"
+    ],
+    "exp": "rep(x, times=n) : répète x en entier n fois → 2,3,2,3,2,3. rep(x, each=n) : répète chaque élément n fois → 2,2,2,3,3,3. seq(1,10,by=2) → 1,3,5,7,9. seq(0,1,length.out=5) → 5 valeurs entre 0 et 1."
+  },
+  {
+    "id": 123,
+    "cat": "python",
+    "q": "install.packages('gas') en R :",
+    "opts": [
+      "Installe le package 'gas' depuis CRAN (syntaxe correcte avec guillemets)",
+      "Charge le package 'gas' en mémoire",
+      "Crée un nouveau package nommé 'gas'",
+      "Met à jour tous les packages R"
+    ],
+    "exp": "install.packages('gas') ou install.packages(\"gas\") : télécharge depuis CRAN. library(gas) : charge le package. require(gas) : idem mais retourne FALSE si absent (pas d'erreur). update.packages() : met à jour tout. packageVersion('ggplot2') : version."
+  },
+  {
+    "id": 124,
+    "cat": "python",
+    "q": "NA et NULL en R sont :",
+    "opts": [
+      "Différents — NA = valeur manquante (absent dans un vecteur), NULL = objet vide/absent (longueur 0)",
+      "Identiques — les deux représentent des valeurs manquantes",
+      "NULL est plus grand que NA",
+      "NA est utilisé uniquement pour les chaînes de caractères"
+    ],
+    "exp": "NA : valeur inconnue dans un vecteur (maintient la longueur). is.na(x). NA se propage dans les calculs : 1 + NA = NA. NULL : objet vide, longueur 0, supprime des éléments de liste. is.null(x). NaN = Not a Number (0/0). Inf = infini."
+  },
+  {
+    "id": 125,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] La base de données NoSQL la plus utilisée pour le stockage évolutif avec Hadoop est :",
+    "opts": [
+      "HBase — conçue nativement au-dessus de HDFS, optimisée pour Hadoop (similaire à Bigtable de Google)",
+      "MongoDB — populaire pour les applications web",
+      "Cassandra — conçue pour la haute disponibilité distribuée",
+      "Oracle — base de données relationnelle leader du marché"
+    ],
+    "exp": "HBase est construite sur HDFS et intégrée nativement avec l'écosystème Hadoop (MapReduce, Hive). Conçue pour les tables sparses et massives (milliards de lignes). Modèle BigTable. Cassandra est aussi excellent pour la dispo mais pas spécifique à Hadoop."
+  },
+  {
+    "id": 126,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] Le transfer learning utilise :",
+    "opts": [
+      "Les connaissances acquises dans une tâche pour améliorer les performances dans une tâche similaire",
+      "L'entraînement simultané de plusieurs modèles indépendants",
+      "L'apprentissage supervisé exclusivement pour transférer des données",
+      "Le transfert de données entre deux bases de données différentes"
+    ],
+    "exp": "Transfer learning : un modèle pré-entraîné sur une grande tâche (ex: ImageNet) est fine-tuné sur une tâche cible avec peu de données. Ex: VGG/ResNet pour classification médicale. Réduit le coût d'entraînement. Fondement de BERT, GPT."
+  },
+  {
+    "id": 127,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] K-means donne de mauvais résultats dans les cas suivants :",
+    "opts": [
+      "1, 2 et 3 — outliers (1), densités différentes (2) ET formes non convexes (3)",
+      "Uniquement avec des outliers",
+      "Uniquement avec des formes non convexes",
+      "Uniquement si le nombre k est mal choisi"
+    ],
+    "exp": "K-means suppose : clusters sphériques et convexes, densités similaires, sensible aux outliers (déplacent les centroïdes). Solutions : DBSCAN (formes arbitraires, résistant outliers), GMM (densités différentes), normaliser avant clustering."
+  },
+  {
+    "id": 128,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] L'inconvénient principal des arbres de décision est :",
+    "opts": [
+      "Ils sont sujets au surapprentissage (overfitting) — capturent le bruit si trop profonds",
+      "Ils sont trop lents pour des datasets de grande taille",
+      "Ils ne peuvent traiter que des variables numériques",
+      "Ils nécessitent que les données soient normalisées"
+    ],
+    "exp": "Arbre de décision : overfitting si profondeur non limitée. Solutions : élagage (pruning), max_depth, min_samples_split. Random Forest (ensemble) corrige ce problème. Avantages : interprétable, pas besoin de normalisation, gère les valeurs manquantes."
+  },
+  {
+    "id": 129,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] Agile vs Waterfall — la principale différence :",
+    "opts": [
+      "Agile est itératif et incrémental (livraisons fréquentes, adaptation), Waterfall est linéaire et séquentiel (phases fixes)",
+      "Agile nécessite plus de documentation que Waterfall",
+      "Waterfall est plus adapté aux petits projets",
+      "Agile ne permet pas les tests jusqu'à la fin"
+    ],
+    "exp": "Waterfall : besoins → conception → dev → test → maintenance. Rigide, difficile de changer les exigences. Agile (Scrum, Kanban) : sprints courts, livraisons continues, feedback rapide. Scrum : Product Backlog, Sprint Planning, Daily Standup, Sprint Review, Retrospective."
+  },
+  {
+    "id": 130,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] Le Datamart est :",
+    "opts": [
+      "Un sous-ensemble d'un Data Warehouse orienté vers un département spécifique (finance, marketing)",
+      "Un stockage de données brutes non structurées",
+      "Un outil ETL pour transformer les données",
+      "Une base de données transactionnelle (OLTP)"
+    ],
+    "exp": "Data Warehouse = entrepôt centralisé pour toute l'entreprise. Datamart = sous-ensemble thématique (ex: DM finance, DM ventes). Plus rapide à construire. Business Intelligence (BI) = DW + Datamart + OLAP + Reporting. ETL alimente le DW."
+  },
+  {
+    "id": 131,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] L'apprentissage fédéré (Federated Learning) :",
+    "opts": [
+      "Entraîne un modèle global sur des données locales (appareils/serveurs) sans centraliser les données — préserve la vie privée",
+      "Utilise plusieurs modèles entraînés séparément et agrège leurs prédictions (ensemble)",
+      "Transfère les poids d'un modèle pré-entraîné vers un nouveau modèle",
+      "Entraîne un modèle sur des données collectées par des agences gouvernementales"
+    ],
+    "exp": "Federated Learning (Google, 2017) : chaque client entraîne localement → envoie uniquement les gradients/mises à jour → agrégation sur le serveur (FedAvg). Données restent sur l'appareil. Ex: clavier prédictif Google Gboard. RGPD-friendly."
+  },
+  {
+    "id": 132,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] Dans le code Python : scaler.fit_transform(X_train) puis scaler.fit_transform(X_test) — quel est le problème ?",
+    "opts": [
+      "Le scaler est re-entraîné sur X_test → data leakage. Il faut utiliser scaler.transform(X_test)",
+      "Le scaler n'est pas initialisé correctement",
+      "fit_transform ne fonctionne pas sur X_train",
+      "Il faut normaliser avant le split train/test"
+    ],
+    "exp": "Data leakage : fit_transform sur X_test = le scaler apprend la distribution du test set. En prod, on n'a pas ces stats. CORRECT : scaler.fit_transform(X_train) puis scaler.transform(X_test). Le scaler doit être 'aveugle' aux données de test."
+  },
+  {
+    "id": 133,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] model.score(predictions, y_test) — quelle erreur contient ce code ?",
+    "opts": [
+      "model.score() prend (X_test, y_test) en paramètres, pas les prédictions — utiliser score(X_test, y_test)",
+      "predictions et y_test ne peuvent pas être comparés",
+      "model.score() n'existe pas pour la régression linéaire",
+      "Il faut d'abord appeler model.fit() avant score()"
+    ],
+    "exp": "model.score(X_test, y_test) : calcule en interne les prédictions depuis X_test et compare avec y_test. Passer directement les prédictions est une erreur. Pour utiliser des prédictions déjà calculées : accuracy_score(y_test, predictions) ou mean_squared_error(y_test, predictions)."
+  },
+  {
+    "id": 134,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] Dans un projet de prédiction des prix immobiliers, le type de problème ML est :",
+    "opts": [
+      "Régression supervisée — la variable cible (prix) est une valeur numérique continue",
+      "Classification — le prix tombe dans des catégories discrètes",
+      "Clustering non supervisé — regrouper des biens similaires",
+      "Apprentissage par renforcement — optimiser une stratégie d'achat"
+    ],
+    "exp": "Prix immobilier = valeur continue → Régression. Algorithmes adaptés : Régression linéaire, Random Forest Regressor, Gradient Boosting (XGBoost), SVR. Si on prédit 'cher/pas cher' → classification. Identifier correctement regression vs classification est la première étape."
+  },
+  {
+    "id": 135,
+    "cat": "epreuve",
+    "q": "[Épreuve 2024] Pourquoi l'accuracy de 99,5% n'est pas suffisante pour évaluer un modèle de détection de fraude ?",
+    "opts": [
+      "Car les fraudes sont rares (<1%) — en prédisant 'toujours légitime', on atteint 99%+ sans détecter aucune fraude",
+      "Car l'accuracy ne mesure pas la vitesse d'exécution du modèle",
+      "Car les données de fraude sont trop complexes pour l'accuracy",
+      "Car une accuracy >99% indique toujours un overfitting"
+    ],
+    "exp": "Dataset déséquilibré : 0.5% fraude, 99.5% légitime. Modèle naïf (tout = légitime) → accuracy=99.5% mais Rappel fraude = 0%. Métriques pertinentes : Rappel (détecter max de fraudes), Précision (éviter faux positifs), F1-score, AUC-ROC."
+  },
+  {
+    "id": 136,
+    "cat": "epreuve",
+    "q": "[Épreuve Tronc Commun] La différence entre liste Python et tuple :",
+    "opts": [
+      "Liste = mutable (peut être modifiée), Tuple = immuable (ne peut pas être modifié après création)",
+      "Liste = immuable, Tuple = mutable",
+      "Les deux sont mutables, différence syntaxique uniquement",
+      "Les deux sont immuables"
+    ],
+    "exp": "list [1,2,3] : mutable → list.append(), list.remove(), list[0] = 5. tuple (1,2,3) : immuable → hashable (peut être clé dict/set). Tuple plus rapide. Données fixes = tuple. Données variables = list. Named tuple = bon des deux."
+  },
+  {
+    "id": 137,
+    "cat": "epreuve",
+    "q": "[Épreuve Tronc Commun] Le langage natif d'Apache Spark est :",
+    "opts": [
+      "Scala — Spark est écrit en Scala, mais dispose d'APIs Python (PySpark), Java et R",
+      "Python — car PySpark est le plus utilisé",
+      "Java — car Spark tourne sur la JVM",
+      "R — car Spark SparkR est intégré"
+    ],
+    "exp": "Spark = écrit en Scala sur la JVM. APIs disponibles : Scala (native, la plus performante), Java, Python (PySpark, la plus populaire en data science), R (SparkR, SparklyR). PySpark ajoute une légère surcharge via Py4J pour communiquer avec la JVM."
+  },
+  {
+    "id": 138,
+    "cat": "epreuve",
+    "q": "[Épreuve Tronc Commun] Les 5V du Big Data sont :",
+    "opts": [
+      "Volume, Vitesse, Variété, Véracité et Valeur — chaque V représente un défi ou dimension du Big Data",
+      "Volume, Vision, Virtualisation, Vérification, Voix",
+      "Vitesse, Validité, Variété, Vue, Vecteur",
+      "Volume, Variance, Volatilité, Vide, Vélocité"
+    ],
+    "exp": "5V : Volume (quantité : TB, PB), Vitesse (temps réel, streaming), Variété (structuré/semi/non structuré), Véracité (qualité, fiabilité), Valeur (utilité métier). Parfois 6V avec Variabilité. Les 3V originaux de Gartner (2001) étaient V/V/V."
+  },
+  {
+    "id": 139,
+    "cat": "epreuve",
+    "q": "[Épreuve Spécialité] La différence entre IA symbolique et connexionniste :",
+    "opts": [
+      "Symbolique = logique formelle et règles explicites (explicable), Connexionniste = réseaux de neurones (boîte noire, apprend des données)",
+      "Connexionniste = règles logiques, Symbolique = réseaux neurones",
+      "Les deux approches sont identiques",
+      "Symbolique = machine learning, Connexionniste = deep learning"
+    ],
+    "exp": "IA symbolique : représentation explicite des connaissances (KB), systèmes experts (IF-THEN), planification. Explicable mais fragile et scalabilité limitée. Connexionniste (neural networks) : apprend implicitement des patterns. Powerful mais opaque. Hybride (neuro-symbolique) = tendance actuelle."
+  },
+  {
+    "id": 140,
+    "cat": "epreuve",
+    "q": "[Épreuve Spécialité] L'ETL dans un Data Warehouse correspond à :",
+    "opts": [
+      "Extraire des sources hétérogènes, Transformer (nettoyer, enrichir), Charger dans l'entrepôt",
+      "Enregistrer, Traiter, Lancer le pipeline",
+      "Encoder, Tester, Livrer en production",
+      "Évaluer, Tracer, Logger les erreurs"
+    ],
+    "exp": "ETL = backbone du Data Warehouse. Extract : SGBD, APIs, fichiers plats, logs. Transform : nettoyage (doublons, NULL), standardisation, enrichissement, agrégation. Load : DW (star schema). ELT moderne : load d'abord dans data lake, transform ensuite avec Spark/dbt."
+  }
+]
