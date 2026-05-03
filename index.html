@@ -704,6 +704,14 @@ let state = {
 // ═══════════════════════════════════════════════
 // SHUFFLE UTILS
 // ═══════════════════════════════════════════════
+function esc(s) {
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 function shuffle(arr) {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
@@ -801,14 +809,14 @@ function renderQuiz() {
     } else if (i === state.chosen) cls += ' selected';
     return `<div class="${cls}" onclick="choose(${i})">
       <span class="opt-letter">${letters[i]}</span>
-      <span>${opt.text}</span>
+      <span>${esc(opt.text)}</span>
     </div>`;
   }).join('');
 
   const expHtml = state.answered ? `
     <div class="explanation">
       <h4>💡 Explication</h4>
-      <p>${q.exp}</p>
+      <p>${esc(q.exp)}</p>
     </div>` : '';
 
   const catInfo = CATS[q.cat];
@@ -822,7 +830,7 @@ function renderQuiz() {
     <div class="progress-wrap"><div class="progress-bar" style="width:${pct}%"></div></div>
     <div class="question-card">
       <span class="cat-badge">${catInfo.icon} ${catInfo.name}</span>
-      <div class="question-text">${q.q}</div>
+      <div class="question-text">${esc(q.q)}</div>
       <div class="options">${optHtml}</div>
       ${expHtml}
     </div>
